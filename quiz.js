@@ -826,7 +826,7 @@
     }
 
     const shareText = `Montei meu primeiro jardim no Jardim Perene! Meu projeto: um cantinho de ${pl.phraseType} ${spacePhrase}. Veja o que escolher para o seu espaço:`;
-    const shareUrl = 'https://jardim-de-bolso-nu.vercel.app';
+    const shareUrl = 'https://quizmonteseuprimeirojardim.vercel.app';
 
     // 1. WhatsApp
     dom.shareWhatsapp.href = `https://api.whatsapp.com/send?text=${encodeURIComponent(shareText + ' ' + shareUrl)}`;
@@ -1016,7 +1016,7 @@
       ctx.fillStyle = '#74c69d';
       ctx.font = '600 24px "Plus Jakarta Sans", sans-serif';
       ctx.textAlign = 'center';
-      ctx.fillText('Descubra o que plantar no seu espaço: jardim-de-bolso-nu.vercel.app', width / 2, height - (isStory ? 100 : 50));
+      ctx.fillText('Descubra o que plantar no seu espaço: quizmonteseuprimeirojardim.vercel.app', width / 2, height - (isStory ? 100 : 50));
 
       // Conversão e Exportação
       canvas.toBlob((blob) => {
@@ -1028,7 +1028,7 @@
           navigator.share({
             files: [file],
             title: 'Meu Primeiro Jardim · Jardim Perene',
-            text: `Meu primeiro jardim ganhou forma no Jardim Perene! Confira o seu em https://jardim-de-bolso-nu.vercel.app`
+            text: `Meu primeiro jardim ganhou forma no Jardim Perene! Confira o seu em https://quizmonteseuprimeirojardim.vercel.app`
           }).then(() => {
             showToast('Pronto para publicar!');
           }).catch(() => {
