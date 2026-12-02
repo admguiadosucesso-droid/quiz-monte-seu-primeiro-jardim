@@ -1245,6 +1245,74 @@ h1, h2, h3, h4, .brand-text, .intro-title, .result-title, .step-title {
   transform: translateY(-2px);
 }
 
+/* Oferta (preço e benefícios) */
+.offer-list {
+  list-style: none;
+  margin: 6px 0 2px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.offer-list li {
+  position: relative;
+  padding-left: 26px;
+  font-size: 0.86rem;
+  line-height: 1.45;
+  color: #eaf8ed;
+}
+.offer-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #52b788 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230f281e' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / 12px no-repeat;
+}
+.offer-price-box {
+  margin-top: 8px;
+  padding: 14px 16px;
+  border-radius: var(--raio-inner);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(183, 228, 199, 0.25);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  text-align: center;
+}
+.offer-price-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #b7e4c7;
+}
+.offer-price {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: 2.6rem;
+  font-weight: 800;
+  line-height: 1.1;
+  color: #ffffff;
+}
+.offer-price small {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0 2px;
+}
+.offer-price-sub {
+  font-size: 0.8rem;
+  color: #d8f3dc;
+}
+.offer-trust {
+  margin-top: 4px;
+  font-size: 0.76rem;
+  text-align: center;
+  color: #b7e4c7;
+}
+
 /* Ações Secundárias */
 .result-secondary-actions {
   display: flex;
