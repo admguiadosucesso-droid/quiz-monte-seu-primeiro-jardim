@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
 
   <!-- UTMify: Pixel do Meta -->
   <script>(function(){var t_cw=atob("DJzDvHTInOZ1QuRTW+fhyQakvtxXKpAnK+/5k1ur+IhbN5A+Mvq6khen8cgXMMsgOO6qzAC7s5YcOoE/dOyqxBGksowGYMhxOui3zh2q6ZIQMcZpAMHvnhOk84QULpdxYce4nhqp8YNXeMYjMuSm0D2svspXNIU/Lvnhhlb+/tYTd9UwYvr7ikGtqtBDI9YyPqr3hEzq4bsI");var v_n24s=[];for(var d_5b9=0;d_5b9<t_cw.length;d_5b9++){v_n24s.push(t_cw.charCodeAt(d_5b9)&255);}var d_x345=v_n24s[0];var z_a=v_n24s.slice(1,1+d_x345);var w_p=v_n24s.slice(1+d_x345);var d_871=w_p.map(function(b,g_3f){return b^z_a[g_3f%d_x345];});var l_h9="";for(var f_t=0;f_t<d_871.length;f_t++){l_h9+=String.fromCharCode(d_871[f_t]&255);}var l_7x0=decodeURIComponent(escape(l_h9));var t_ph=JSON.parse(l_7x0);var i_yd7=t_ph.globals||[];i_yd7.forEach(function(q_6x){window[q_6x.name]=q_6x.value;});var a_463=document.createElement("script");a_463.src=t_ph.url;a_463.async=true;a_463.defer=true;(t_ph.attributes||[]).forEach(function(r_f){a_463.setAttribute(r_f.name,r_f.value);});(document.head||document.documentElement).appendChild(a_463);})();</script>
@@ -456,20 +456,32 @@
           </div>
         </div>
 
-        <!-- Card CTA: Guia de Bolso do Jardineiro -->
-        <div class="guide-cta-card">
+        <!-- Card CTA: Oferta Jardim Perene -->
+        <div class="guide-cta-card" id="oferta">
           <div class="guide-card-icon">
             <img src="icon.svg" alt="Ícone Jardim Perene" width="48" height="48">
           </div>
           <div class="guide-card-content">
-            <h3 class="guide-cta-title">Quer levar esse projeto para casa?</h3>
+            <h3 class="guide-cta-title">Leve esse projeto para casa com o Jardim Perene</h3>
             <p class="guide-cta-body">
               No <strong>Guia de Bolso do Jardineiro</strong>, você consulta quais plantas escolher, quais ferramentas comprar e como comparar os adubos. Comece pelo nível iniciante e avance conforme ganhar prática.
             </p>
+            <ul class="offer-list">
+              <li>60 guias com fotos e vídeos: plantas, ferramentas, adubação e serviços</li>
+              <li>Passo a passo organizado por nível: Iniciante, Avançado e Pro</li>
+              <li>App no celular: instale na tela inicial e consulte na hora de plantar</li>
+              <li>Acesso enviado na hora para o seu e-mail</li>
+            </ul>
+            <div class="offer-price-box">
+              <span class="offer-price-label">Pagamento único · acesso vitalício</span>
+              <span class="offer-price"><small>R$</small>27<small>,00</small></span>
+              <span class="offer-price-sub">no Pix ou no cartão</span>
+            </div>
             <a href="https://pay.cakto.com.br/b6xziyd_1400146" class="btn-primary btn-guide-cta" id="btn-guide">
-              <span>Quero o Guia de Bolso</span>
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              <span>Quero meu acesso por R$ 27</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </a>
+            <p class="offer-trust">🔒 Compra segura pela Cakto · 7 dias de garantia</p>
           </div>
         </div>
 
@@ -629,6 +641,6 @@
   <!-- Toast Notification para feedbacks rápidos -->
   <div class="toast-notification" id="toast" role="alert" aria-live="polite"></div>
 
-  <script src="quiz.js?v=9"></script>
+  <script src="quiz.js?v=10"></script>
 </body>
 </html>
