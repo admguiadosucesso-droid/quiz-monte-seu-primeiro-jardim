@@ -1,4 +1,4 @@
-const CACHE_NAME = 'quiz-jardim-v9';
+const CACHE_NAME = 'quiz-jardim-v10';
 const ASSETS_TO_CACHE = [
   '/',
   '/index.html',
